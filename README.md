@@ -14,8 +14,10 @@
 - 🌱 Focused on cybersecurity, specifically OSINT (Open-Source Intelligence)
 - 🎯 Goal: Becoming a Cybersecurity Specialist with a strong focus on OSINT and Threat Intelligence
 
-<img src="https://img.shields.io/badge/CYBERSECURITY & WEB DEVELOPER-992FF7?style=for-the-badge&logo=unity&logoColor=2d2d2d" />
-<img src="https://img.shields.io/badge/BALIKPAPAN • INDONESIA-2d2d2d?style=for-the-badge&logo=googlemaps&logoColor=992FF7" />
+<p align="left">
+  <img src="https://img.shields.io/badge/CYBERSECURITY & WEB DEVELOPER-992FF7?style=for-the-badge&logo=unity&logoColor=2d2d2d" /> 
+  <img src="https://img.shields.io/badge/BALIKPAPAN • INDONESIA-2d2d2d?style=for-the-badge&logo=googlemaps&logoColor=992FF7" />
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:ffffff&height=3&section=header" width="100%">
 
