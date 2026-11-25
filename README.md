@@ -14,6 +14,9 @@
 - 🌱 Focused on cybersecurity, specifically OSINT (Open-Source Intelligence)
 - 🎯 Goal: Becoming a Cybersecurity Specialist with a strong focus on OSINT and Threat Intelligence
 
+<img src="https://img.shields.io/badge/CYBERSECURITY & WEB DEVELOPER-992FF7?style=for-the-badge&logo=unity&logoColor=2d2d2d" />
+<img src="https://img.shields.io/badge/BALIKPAPAN • INDONESIA-2d2d2d?style=for-the-badge&logo=googlemaps&logoColor=992FF7" />
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:ffffff&height=3&section=header" width="100%">
 
 ## ⚙️Tech Stack
@@ -24,7 +27,8 @@
   #### Language
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://camo.githubusercontent.com/488f2a917dd538ccaf5380558f738903ed67f8b66575e5e3596fe3fd53cb7a20/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4a6176612d4544384230303f7374796c653d666f722d7468652d6261646765266c6f676f3d6f70656e6a646b266c6f676f436f6c6f723d7768697465" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
 
   #### Tools
   <img src="https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
